@@ -1,0 +1,130 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ui version="4.0">
+  <class>CreateIncident</class>
+  <widget class="QDialog" name="CreateIncident">
+    <property name="styleSheet">
+      <string>QDialog#CreateIncident { background: white; } QLabel { background: #bdd3f8; color: #17243b; padding: 10px; font-weight: bold; } QLineEdit, QTextEdit, QComboBox, QDateEdit { background: white; color: #222; border: 1px solid #bcbcbc; border-radius: 3px; padding: 5px; } QPushButton { background: #104ce4; color: white; padding: 7px; border-radius: 4px; font-weight: bold; } QPushButton#btnNueva { background: white; color: #104ce4; border: 2px solid #104ce4; }</string>
+    </property>
+    <layout class="QVBoxLayout" name="verticalLayout">
+      <item>
+        <layout class="QHBoxLayout" name="navigation">
+          <item>
+            <widget class="QPushButton" name="btnIncidencias">
+              <property name="text">
+                <string>Incidencias</string>
+              </property>
+            </widget>
+          </item>
+          <item>
+            <widget class="QPushButton" name="btnNueva">
+              <property name="text">
+                <string>Crear nueva incidencia</string>
+              </property>
+            </widget>
+          </item>
+          <item>
+            <widget class="QPushButton" name="btnFiltrar">
+              <property name="text">
+                <string>Filtrar incidencias</string>
+              </property>
+            </widget>
+          </item>
+        </layout>
+      </item>
+      <item>
+        <layout class="QGridLayout" name="form" rowstretch="0,1,0,0,0,0,0" columnstretch="0,1">
+          <item row="0" column="0">
+            <widget class="QLabel" name="title_edit_label">
+              <property name="text">
+                <string>Nombre de la incidencia *</string>
+              </property>
+            </widget>
+          </item>
+          <item row="0" column="1">
+            <widget class="QLineEdit" name="title_edit" />
+          </item>
+          <item row="1" column="0">
+            <widget class="QLabel" name="description_edit_label">
+              <property name="text">
+                <string>Motivo de la incidencia *</string>
+              </property>
+            </widget>
+          </item>
+          <item row="1" column="1">
+            <widget class="QTextEdit" name="description_edit">
+              <property name="acceptRichText">
+                <bool>false</bool>
+              </property>
+            </widget>
+          </item>
+          <item row="2" column="0">
+            <widget class="QLabel" name="status_combo_label">
+              <property name="text">
+                <string>Estado</string>
+              </property>
+            </widget>
+          </item>
+          <item row="2" column="1">
+            <widget class="QComboBox" name="status_combo" />
+          </item>
+          <item row="3" column="0">
+            <widget class="QLabel" name="priority_combo_label">
+              <property name="text">
+                <string>Prioridad</string>
+              </property>
+            </widget>
+          </item>
+          <item row="3" column="1">
+            <widget class="QComboBox" name="priority_combo" />
+          </item>
+          <item row="4" column="0">
+            <widget class="QLabel" name="date_edit_label">
+              <property name="text">
+                <string>Fecha</string>
+              </property>
+            </widget>
+          </item>
+          <item row="4" column="1">
+            <widget class="QDateEdit" name="date_edit">
+              <property name="calendarPopup">
+                <bool>true</bool>
+              </property>
+              <property name="displayFormat">
+                <string>dd/MM/yyyy</string>
+              </property>
+            </widget>
+          </item>
+          <item row="5" column="0">
+            <widget class="QLabel" name="category_edit_label">
+              <property name="text">
+                <string>Categoría *</string>
+              </property>
+            </widget>
+          </item>
+          <item row="5" column="1">
+            <widget class="QLineEdit" name="category_edit" />
+          </item>
+          <item row="6" column="0">
+            <widget class="QLabel" name="assignee_edit_label">
+              <property name="text">
+                <string>Responsable</string>
+              </property>
+            </widget>
+          </item>
+          <item row="6" column="1">
+            <widget class="QLineEdit" name="assignee_edit" />
+          </item>
+        </layout>
+      </item>
+      <item>
+        <widget class="QPushButton" name="btnGuardar">
+          <property name="text">
+            <string>Crear incidencia</string>
+          </property>
+        </widget>
+      </item>
+    </layout>
+  </widget>
+  <resources />
+  <connections />
+</ui>
