@@ -2,7 +2,7 @@
 
 ## Creación de la pantalla de nueva incidencia
 
-Para realizar esta parte del proyecto hemos trabajado con **Qt Designer** y Python, modificando el diseño de la ventana y conectando los diferentes componentes para poder crear nuevas incidencias.
+En esta parte del proyecto hemos trabajado en la creación de nuevas incidencias, modificando el diseño del formulario desde Qt Designer y realizando los cambios necesarios en Python para recoger los datos y crear las incidencias.
 
 ### 1. Crear la ventana
 
@@ -20,7 +20,7 @@ En la parte superior hemos añadido tres botones (`QPushButton`):
 
 Los hemos colocado uno al lado del otro y hemos cambiado su apariencia utilizando tonos azules, texto blanco y bordes redondeados.
 
-También hemos conectado el botón **Crear nueva incidencia** para mostrar el formulario. Los otros dos botones aparecen en la interfaz, pero todavía no tienen sus acciones activadas.
+En nuestro trabajo nos hemos centrado en el botón **Crear nueva incidencia**, conectándolo para que muestre el formulario correspondiente.
 
 ### 3. Crear el formulario de incidencias
 
@@ -64,9 +64,9 @@ Después hemos generado el archivo Python `ui_kev_mainwindow.py` a partir del di
 
 ### 7. Conectar la interfaz con Python
 
-En el archivo `main_window.py` hemos realizado los cambios necesarios para conectar los componentes de la interfaz con sus acciones.
+En el archivo `main_window.py` hemos realizado los cambios necesarios para conectar el formulario con Python.
 
-También hemos preparado la carga de las opciones de estado y prioridad desde Python, utilizando los valores definidos en `Status` y `Priority`.
+También hemos preparado la carga de las opciones de estado y prioridad, utilizando los valores definidos en `Status` y `Priority`.
 
 Para crear las incidencias utilizamos `IncidentService`, que se encarga de gestionar los datos introducidos en el formulario.
 
@@ -76,7 +76,7 @@ Al principio tuvimos un problema al ejecutar `main_window.py`, porque intentaba 
 
 Para solucionarlo, añadimos el archivo `ui_kev_mainwindow.py` y ajustamos su utilización para que pudiera cargar correctamente el diseño.
 
-Otro problema fue organizar los archivos que nos había proporcionado el profesor. Nos costó saber qué archivos teníamos que utilizar y cómo estaban relacionados, por lo que tuvimos que revisar las rutas y la estructura del proyecto hasta conseguir que funcionara correctamente.
+Otro problema que tuvimos fue organizar los archivos del proyecto. Revisamos las rutas y las conexiones entre los diferentes archivos hasta conseguir que `main_window.py` cargara correctamente la interfaz mediante `ui_kev_mainwindow.py`.
 
 ### 9. Archivos utilizados
 
@@ -90,8 +90,6 @@ Los principales archivos con los que hemos trabajado son:
 
 ## Resultado
 
-Al terminar tenemos preparada la pantalla para crear nuevas incidencias, con todos sus campos, las listas desplegables y el selector de fecha.
+Hemos terminado la parte de creación de nuevas incidencias, con sus diferentes campos, listas desplegables y selector de fecha.
 
-También hemos conectado el formulario con Python para recoger los datos y crear las incidencias.
-
-Los botones de consultar y filtrar todavía quedan pendientes de conectar.
+También hemos conectado el formulario con Python para recoger los datos introducidos y poder crear nuevas incidencias.
